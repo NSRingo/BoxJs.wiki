@@ -3,6 +3,7 @@
 ## 使用说明
 * [BoxJs官方说明文档](https://chavyleung.gitbook.io/boxjs/)
 
+<!--ignore:start-->
 ## BoxJs安装链接
 * Loon:
   * 🆕点击一键安装: [boxjs.rewrite.loon.plugin](https://api.boxjs.app/loon-install "🧰 BoxJs") 
@@ -17,6 +18,7 @@
 * Stash:
   * 🆕点击一键安装: [boxjs.rewrite.stash.stoverride](https://link.stash.ws/install-override/github.com/chavyleung/scripts/raw/master/box/rewrite/boxjs.rewrite.stash.stoverride "🧰 BoxJs")
   * `覆写`链接: [boxjs.rewrite.stash.stoverride](https://github.com/chavyleung/scripts/raw/master/box/rewrite/boxjs.rewrite.stash.stoverride "🧰 BoxJs")
+<!--ignore:end-->
 
 ## 订阅链接
 ### iOS 18、macOS 15、watchOS 11 及以上
